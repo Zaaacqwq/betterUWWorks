@@ -25,7 +25,7 @@
     "docx": "^9.7.1",
     "driver.js": "^1.8.0",
     "drizzle-orm": "^0.45.2",
-    "mammoth": "^1.12.0",
+    "mammoth": "^1.12.3",
     "next": "16.2.6",
     "next-auth": "^5.0.0-beta.32",
     "pdf-lib": "^1.17.1",
